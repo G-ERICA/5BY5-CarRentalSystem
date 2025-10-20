@@ -16,7 +16,7 @@ do
     Console.WriteLine("O que gostaria de acessar?" +
         "\n1 - Cadastrar Parceiro" +
         "\n2 - Cadastrar Veículo" +
-        "\n3 - Registrar Locação" + 
+        "\n3 - Registrar Locação" +
         "\n4 - Consultar Cadastros e Locações" +
         "\n0 - Sair");
     menu = Console.ReadLine ()!;
